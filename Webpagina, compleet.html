@@ -1,0 +1,2143 @@
+<!DOCTYPE html>
+<!-- saved from url=(0071)https://agent-6b2502f1a2124e80f9-%2Djoyful-cuchufli-7ddcc8.netlify.app/ -->
+<html lang="nl"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+  
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ZolderPrint | 3D Geprinte Hondjes met Beweegbare Ogen</title>
+  <meta name="description" content="Schattige 3D-geprinte hondjes met echt bewegende wiebeloogjes, handgemaakt op een zolder in Tilburg. Franse Bulldog, Boston Terriër en Mopshond.">
+  <link rel="preconnect" href="https://fonts.googleapis.com/">
+  <link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin="">
+  <link href="./Webpagina, compleet_files/css2" rel="stylesheet">
+  <!-- Tailwind CSS v4 (browser build) -->
+  <script src="./Webpagina, compleet_files/browser@4"></script><style>/*! tailwindcss v4.3.5 | MIT License | https://tailwindcss.com */
+@layer properties;
+@layer theme, base, components, utilities;
+@layer theme {
+  :root, :host {
+    --font-sans: "Nunito", ui-sans-serif, system-ui, sans-serif;
+    --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', 'Courier New',
+    monospace;
+    --color-orange-50: oklch(98% 0.016 73.684);
+    --color-orange-200: oklch(90.1% 0.076 70.697);
+    --color-orange-300: oklch(83.7% 0.128 66.29);
+    --color-orange-400: oklch(75% 0.183 55.934);
+    --color-orange-500: oklch(70.5% 0.213 47.604);
+    --color-orange-600: oklch(64.6% 0.222 41.116);
+    --color-orange-700: oklch(55.3% 0.195 38.402);
+    --color-orange-800: oklch(47% 0.157 37.304);
+    --color-amber-50: oklch(98.7% 0.022 95.277);
+    --color-amber-200: oklch(92.4% 0.12 95.746);
+    --color-amber-300: oklch(87.9% 0.169 91.605);
+    --color-amber-500: oklch(76.9% 0.188 70.08);
+    --color-amber-600: oklch(66.6% 0.179 58.318);
+    --color-amber-900: oklch(41.4% 0.112 45.904);
+    --color-yellow-200: oklch(94.5% 0.129 101.54);
+    --color-yellow-300: oklch(90.5% 0.182 98.111);
+    --color-yellow-400: oklch(85.2% 0.199 91.936);
+    --color-emerald-50: oklch(97.9% 0.021 166.113);
+    --color-emerald-700: oklch(50.8% 0.118 165.612);
+    --color-stone-200: oklch(92.3% 0.003 48.717);
+    --color-stone-400: oklch(70.9% 0.01 56.259);
+    --color-stone-500: oklch(55.3% 0.013 58.071);
+    --color-stone-600: oklch(44.4% 0.011 73.639);
+    --color-stone-700: oklch(37.4% 0.01 67.558);
+    --color-stone-800: oklch(26.8% 0.007 34.298);
+    --color-stone-900: oklch(21.6% 0.006 56.043);
+    --color-white: #fff;
+    --spacing: 0.25rem;
+    --container-2xl: 42rem;
+    --container-3xl: 48rem;
+    --container-6xl: 72rem;
+    --text-xs: 0.75rem;
+    --text-xs--line-height: calc(1 / 0.75);
+    --text-sm: 0.875rem;
+    --text-sm--line-height: calc(1.25 / 0.875);
+    --text-base: 1rem;
+    --text-base--line-height: calc(1.5 / 1);
+    --text-lg: 1.125rem;
+    --text-lg--line-height: calc(1.75 / 1.125);
+    --text-xl: 1.25rem;
+    --text-xl--line-height: calc(1.75 / 1.25);
+    --text-2xl: 1.5rem;
+    --text-2xl--line-height: calc(2 / 1.5);
+    --text-3xl: 1.875rem;
+    --text-3xl--line-height: calc(2.25 / 1.875);
+    --text-4xl: 2.25rem;
+    --text-4xl--line-height: calc(2.5 / 2.25);
+    --text-5xl: 3rem;
+    --text-5xl--line-height: 1;
+    --text-6xl: 3.75rem;
+    --text-6xl--line-height: 1;
+    --font-weight-normal: 400;
+    --font-weight-semibold: 600;
+    --font-weight-bold: 700;
+    --font-weight-extrabold: 800;
+    --tracking-tight: -0.025em;
+    --tracking-wide: 0.025em;
+    --tracking-wider: 0.05em;
+    --leading-tight: 1.25;
+    --radius-xl: 0.75rem;
+    --radius-2xl: 1rem;
+    --radius-3xl: 1.5rem;
+    --blur-md: 12px;
+    --blur-3xl: 64px;
+    --default-transition-duration: 150ms;
+    --default-transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+    --default-font-family: var(--font-sans);
+    --default-mono-font-family: var(--font-mono);
+    --font-display: "Fredoka", ui-rounded, system-ui, sans-serif;
+    --animate-wiggle: wiggle 2.4s ease-in-out infinite;
+  }
+}
+@layer base {
+  *, ::after, ::before, ::backdrop, ::file-selector-button {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    border: 0 solid;
+  }
+  html, :host {
+    line-height: 1.5;
+    -webkit-text-size-adjust: 100%;
+    tab-size: 4;
+    font-family: var(--default-font-family, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', 'Noto Sans', Arial, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji');
+    font-feature-settings: var(--default-font-feature-settings, normal);
+    font-variation-settings: var(--default-font-variation-settings, normal);
+    -webkit-tap-highlight-color: transparent;
+  }
+  hr {
+    height: 0;
+    color: inherit;
+    border-top-width: 1px;
+  }
+  abbr:where([title]) {
+    -webkit-text-decoration: underline dotted;
+    text-decoration: underline dotted;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    font-size: inherit;
+    font-weight: inherit;
+  }
+  a {
+    color: inherit;
+    -webkit-text-decoration: inherit;
+    text-decoration: inherit;
+  }
+  b, strong {
+    font-weight: bolder;
+  }
+  code, kbd, samp, pre {
+    font-family: var(--default-mono-font-family, ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', 'Courier New', monospace);
+    font-feature-settings: var(--default-mono-font-feature-settings, normal);
+    font-variation-settings: var(--default-mono-font-variation-settings, normal);
+    font-size: 1em;
+  }
+  small {
+    font-size: 80%;
+  }
+  sub, sup {
+    font-size: 75%;
+    line-height: 0;
+    position: relative;
+    vertical-align: baseline;
+  }
+  sub {
+    bottom: -0.25em;
+  }
+  sup {
+    top: -0.5em;
+  }
+  table {
+    text-indent: 0;
+    border-color: inherit;
+    border-collapse: collapse;
+  }
+  :-moz-focusring:where(:not(iframe)) {
+    outline: auto;
+  }
+  progress {
+    vertical-align: baseline;
+  }
+  summary {
+    display: list-item;
+  }
+  ol, ul, menu {
+    list-style: none;
+  }
+  img, svg, video, canvas, audio, iframe, embed, object {
+    display: block;
+    vertical-align: middle;
+  }
+  img, video {
+    max-width: 100%;
+    height: auto;
+  }
+  button, input, select, optgroup, textarea, ::file-selector-button {
+    font: inherit;
+    font-feature-settings: inherit;
+    font-variation-settings: inherit;
+    letter-spacing: inherit;
+    color: inherit;
+    border-radius: 0;
+    background-color: transparent;
+    opacity: 1;
+  }
+  :where(select:is([multiple], [size])) optgroup {
+    font-weight: bolder;
+  }
+  :where(select:is([multiple], [size])) optgroup option {
+    padding-inline-start: 20px;
+  }
+  ::file-selector-button {
+    margin-inline-end: 4px;
+  }
+  ::placeholder {
+    opacity: 1;
+  }
+  @supports (not (-webkit-appearance: -apple-pay-button))  or (contain-intrinsic-size: 1px) {
+    ::placeholder {
+      color: currentcolor;
+      @supports (color: color-mix(in lab, red, red)) {
+        color: color-mix(in oklab, currentcolor 50%, transparent);
+      }
+    }
+  }
+  textarea {
+    resize: vertical;
+  }
+  ::-webkit-search-decoration {
+    -webkit-appearance: none;
+  }
+  ::-webkit-date-and-time-value {
+    min-height: 1lh;
+    text-align: inherit;
+  }
+  ::-webkit-datetime-edit {
+    display: inline-flex;
+  }
+  ::-webkit-datetime-edit-fields-wrapper {
+    padding: 0;
+  }
+  ::-webkit-datetime-edit, ::-webkit-datetime-edit-year-field, ::-webkit-datetime-edit-month-field, ::-webkit-datetime-edit-day-field, ::-webkit-datetime-edit-hour-field, ::-webkit-datetime-edit-minute-field, ::-webkit-datetime-edit-second-field, ::-webkit-datetime-edit-millisecond-field, ::-webkit-datetime-edit-meridiem-field {
+    padding-block: 0;
+  }
+  ::-webkit-calendar-picker-indicator {
+    line-height: 1;
+  }
+  :-moz-ui-invalid {
+    box-shadow: none;
+  }
+  button, input:where([type='button'], [type='reset'], [type='submit']), ::file-selector-button {
+    appearance: button;
+  }
+  ::-webkit-inner-spin-button, ::-webkit-outer-spin-button {
+    height: auto;
+  }
+  [hidden]:where(:not([hidden='until-found'])) {
+    display: none !important;
+  }
+}
+@layer utilities {
+  .pointer-events-none {
+    pointer-events: none;
+  }
+  .sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+    border-width: 0;
+  }
+  .absolute {
+    position: absolute;
+  }
+  .fixed {
+    position: fixed;
+  }
+  .relative {
+    position: relative;
+  }
+  .sticky {
+    position: sticky;
+  }
+  .inset-0 {
+    inset: 0px;
+  }
+  .-top-3 {
+    top: calc(var(--spacing) * -3);
+  }
+  .-top-32 {
+    top: calc(var(--spacing) * -32);
+  }
+  .top-0 {
+    top: 0px;
+  }
+  .top-1\/3 {
+    top: calc(1 / 3 * 100%);
+  }
+  .top-3 {
+    top: calc(var(--spacing) * 3);
+  }
+  .-right-2 {
+    right: calc(var(--spacing) * -2);
+  }
+  .-right-32 {
+    right: calc(var(--spacing) * -32);
+  }
+  .right-3 {
+    right: calc(var(--spacing) * 3);
+  }
+  .-bottom-2 {
+    bottom: calc(var(--spacing) * -2);
+  }
+  .bottom-0 {
+    bottom: 0px;
+  }
+  .bottom-3 {
+    bottom: calc(var(--spacing) * 3);
+  }
+  .bottom-6 {
+    bottom: calc(var(--spacing) * 6);
+  }
+  .-left-24 {
+    left: calc(var(--spacing) * -24);
+  }
+  .left-0 {
+    left: 0px;
+  }
+  .left-1\/2 {
+    left: calc(1 / 2 * 100%);
+  }
+  .left-1\/4 {
+    left: calc(1 / 4 * 100%);
+  }
+  .left-3 {
+    left: calc(var(--spacing) * 3);
+  }
+  .-z-10 {
+    z-index: calc(10 * -1);
+  }
+  .z-10 {
+    z-index: 10;
+  }
+  .z-30 {
+    z-index: 30;
+  }
+  .z-40 {
+    z-index: 40;
+  }
+  .mx-auto {
+    margin-inline: auto;
+  }
+  .mt-1 {
+    margin-top: var(--spacing);
+  }
+  .mt-2 {
+    margin-top: calc(var(--spacing) * 2);
+  }
+  .mt-3 {
+    margin-top: calc(var(--spacing) * 3);
+  }
+  .mt-5 {
+    margin-top: calc(var(--spacing) * 5);
+  }
+  .mt-6 {
+    margin-top: calc(var(--spacing) * 6);
+  }
+  .mt-8 {
+    margin-top: calc(var(--spacing) * 8);
+  }
+  .mt-16 {
+    margin-top: calc(var(--spacing) * 16);
+  }
+  .mt-auto {
+    margin-top: auto;
+  }
+  .mb-1 {
+    margin-bottom: var(--spacing);
+  }
+  .mb-4 {
+    margin-bottom: calc(var(--spacing) * 4);
+  }
+  .block {
+    display: block;
+  }
+  .flex {
+    display: flex;
+  }
+  .grid {
+    display: grid;
+  }
+  .hidden {
+    display: none;
+  }
+  .inline-block {
+    display: inline-block;
+  }
+  .inline-flex {
+    display: inline-flex;
+  }
+  .aspect-\[4\/3\] {
+    aspect-ratio: 4/3;
+  }
+  .size-9 {
+    width: calc(var(--spacing) * 9);
+    height: calc(var(--spacing) * 9);
+  }
+  .size-12 {
+    width: calc(var(--spacing) * 12);
+    height: calc(var(--spacing) * 12);
+  }
+  .size-80 {
+    width: calc(var(--spacing) * 80);
+    height: calc(var(--spacing) * 80);
+  }
+  .size-96 {
+    width: calc(var(--spacing) * 96);
+    height: calc(var(--spacing) * 96);
+  }
+  .size-\[28rem\] {
+    width: 28rem;
+    height: 28rem;
+  }
+  .size-full {
+    width: 100%;
+    height: 100%;
+  }
+  .h-3 {
+    height: calc(var(--spacing) * 3);
+  }
+  .min-h-screen {
+    min-height: 100vh;
+  }
+  .w-full {
+    width: 100%;
+  }
+  .max-w-2xl {
+    max-width: var(--container-2xl);
+  }
+  .max-w-3xl {
+    max-width: var(--container-3xl);
+  }
+  .max-w-6xl {
+    max-width: var(--container-6xl);
+  }
+  .min-w-7 {
+    min-width: calc(var(--spacing) * 7);
+  }
+  .flex-1 {
+    flex: 1;
+  }
+  .shrink-0 {
+    flex-shrink: 0;
+  }
+  .-translate-x-1\/2 {
+    --tw-translate-x: calc(calc(1 / 2 * 100%) * -1);
+    translate: var(--tw-translate-x) var(--tw-translate-y);
+  }
+  .translate-y-6 {
+    --tw-translate-y: calc(var(--spacing) * 6);
+    translate: var(--tw-translate-x) var(--tw-translate-y);
+  }
+  .-rotate-2 {
+    rotate: calc(2deg * -1);
+  }
+  .-rotate-3 {
+    rotate: calc(3deg * -1);
+  }
+  .rotate-6 {
+    rotate: 6deg;
+  }
+  .rotate-12 {
+    rotate: 12deg;
+  }
+  .rotate-\[-2deg\] {
+    rotate: -2deg;
+  }
+  .rotate-\[2deg\] {
+    rotate: 2deg;
+  }
+  .animate-wiggle {
+    animation: var(--animate-wiggle);
+  }
+  .cursor-pointer {
+    cursor: pointer;
+  }
+  .scroll-mt-24 {
+    scroll-margin-top: calc(var(--spacing) * 24);
+  }
+  .grid-cols-1 {
+    grid-template-columns: repeat(1, minmax(0, 1fr));
+  }
+  .grid-cols-3 {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  .flex-col {
+    flex-direction: column;
+  }
+  .flex-wrap {
+    flex-wrap: wrap;
+  }
+  .place-items-center {
+    place-items: center;
+  }
+  .items-center {
+    align-items: center;
+  }
+  .items-end {
+    align-items: flex-end;
+  }
+  .items-start {
+    align-items: flex-start;
+  }
+  .justify-between {
+    justify-content: space-between;
+  }
+  .gap-2 {
+    gap: calc(var(--spacing) * 2);
+  }
+  .gap-2\.5 {
+    gap: calc(var(--spacing) * 2.5);
+  }
+  .gap-3 {
+    gap: calc(var(--spacing) * 3);
+  }
+  .gap-4 {
+    gap: calc(var(--spacing) * 4);
+  }
+  .gap-6 {
+    gap: calc(var(--spacing) * 6);
+  }
+  .gap-8 {
+    gap: calc(var(--spacing) * 8);
+  }
+  :where(.space-y-2 > :not(:last-child)) {
+    --tw-space-y-reverse: 0;
+    margin-block-start: calc(calc(var(--spacing) * 2) * var(--tw-space-y-reverse));
+    margin-block-end: calc(calc(var(--spacing) * 2) * calc(1 - var(--tw-space-y-reverse)));
+  }
+  :where(.space-y-3 > :not(:last-child)) {
+    --tw-space-y-reverse: 0;
+    margin-block-start: calc(calc(var(--spacing) * 3) * var(--tw-space-y-reverse));
+    margin-block-end: calc(calc(var(--spacing) * 3) * calc(1 - var(--tw-space-y-reverse)));
+  }
+  :where(.space-y-5 > :not(:last-child)) {
+    --tw-space-y-reverse: 0;
+    margin-block-start: calc(calc(var(--spacing) * 5) * var(--tw-space-y-reverse));
+    margin-block-end: calc(calc(var(--spacing) * 5) * calc(1 - var(--tw-space-y-reverse)));
+  }
+  .overflow-hidden {
+    overflow: hidden;
+  }
+  .rounded-2xl {
+    border-radius: var(--radius-2xl);
+  }
+  .rounded-3xl {
+    border-radius: var(--radius-3xl);
+  }
+  .rounded-\[2rem\] {
+    border-radius: 2rem;
+  }
+  .rounded-full {
+    border-radius: calc(infinity * 1px);
+  }
+  .rounded-xl {
+    border-radius: var(--radius-xl);
+  }
+  .border-2 {
+    border-style: var(--tw-border-style);
+    border-width: 2px;
+  }
+  .border-t-2 {
+    border-top-style: var(--tw-border-style);
+    border-top-width: 2px;
+  }
+  .border-b {
+    border-bottom-style: var(--tw-border-style);
+    border-bottom-width: 1px;
+  }
+  .border-dashed {
+    --tw-border-style: dashed;
+    border-style: dashed;
+  }
+  .border-amber-200 {
+    border-color: var(--color-amber-200);
+  }
+  .border-amber-200\/70 {
+    border-color: color-mix(in srgb, oklch(92.4% 0.12 95.746) 70%, transparent);
+    @supports (color: color-mix(in lab, red, red)) {
+      border-color: color-mix(in oklab, var(--color-amber-200) 70%, transparent);
+    }
+  }
+  .border-orange-300 {
+    border-color: var(--color-orange-300);
+  }
+  .border-stone-200 {
+    border-color: var(--color-stone-200);
+  }
+  .border-stone-900 {
+    border-color: var(--color-stone-900);
+  }
+  .bg-amber-50 {
+    background-color: var(--color-amber-50);
+  }
+  .bg-amber-50\/80 {
+    background-color: color-mix(in srgb, oklch(98.7% 0.022 95.277) 80%, transparent);
+    @supports (color: color-mix(in lab, red, red)) {
+      background-color: color-mix(in oklab, var(--color-amber-50) 80%, transparent);
+    }
+  }
+  .bg-amber-300\/30 {
+    background-color: color-mix(in srgb, oklch(87.9% 0.169 91.605) 30%, transparent);
+    @supports (color: color-mix(in lab, red, red)) {
+      background-color: color-mix(in oklab, var(--color-amber-300) 30%, transparent);
+    }
+  }
+  .bg-emerald-50 {
+    background-color: var(--color-emerald-50);
+  }
+  .bg-orange-50 {
+    background-color: var(--color-orange-50);
+  }
+  .bg-orange-300\/30 {
+    background-color: color-mix(in srgb, oklch(83.7% 0.128 66.29) 30%, transparent);
+    @supports (color: color-mix(in lab, red, red)) {
+      background-color: color-mix(in oklab, var(--color-orange-300) 30%, transparent);
+    }
+  }
+  .bg-stone-900 {
+    background-color: var(--color-stone-900);
+  }
+  .bg-white {
+    background-color: var(--color-white);
+  }
+  .bg-white\/70 {
+    background-color: color-mix(in srgb, #fff 70%, transparent);
+    @supports (color: color-mix(in lab, red, red)) {
+      background-color: color-mix(in oklab, var(--color-white) 70%, transparent);
+    }
+  }
+  .bg-white\/90 {
+    background-color: color-mix(in srgb, #fff 90%, transparent);
+    @supports (color: color-mix(in lab, red, red)) {
+      background-color: color-mix(in oklab, var(--color-white) 90%, transparent);
+    }
+  }
+  .bg-yellow-300 {
+    background-color: var(--color-yellow-300);
+  }
+  .bg-yellow-300\/40 {
+    background-color: color-mix(in srgb, oklch(90.5% 0.182 98.111) 40%, transparent);
+    @supports (color: color-mix(in lab, red, red)) {
+      background-color: color-mix(in oklab, var(--color-yellow-300) 40%, transparent);
+    }
+  }
+  .bg-yellow-400 {
+    background-color: var(--color-yellow-400);
+  }
+  .bg-gradient-to-br {
+    --tw-gradient-position: to bottom right in oklab;
+    background-image: linear-gradient(var(--tw-gradient-stops));
+  }
+  .bg-gradient-to-r {
+    --tw-gradient-position: to right in oklab;
+    background-image: linear-gradient(var(--tw-gradient-stops));
+  }
+  .bg-\[radial-gradient\(\#f59e0b22_1\.5px\,transparent_1\.5px\)\] {
+    background-image: radial-gradient(#f59e0b22 1.5px,transparent 1.5px);
+  }
+  .bg-\[radial-gradient\(\#ffffff66_2px\,transparent_2px\)\] {
+    background-image: radial-gradient(#ffffff66 2px,transparent 2px);
+  }
+  .from-amber-200 {
+    --tw-gradient-from: var(--color-amber-200);
+    --tw-gradient-stops: var(--tw-gradient-via-stops, var(--tw-gradient-position), var(--tw-gradient-from) var(--tw-gradient-from-position), var(--tw-gradient-to) var(--tw-gradient-to-position));
+  }
+  .from-orange-200 {
+    --tw-gradient-from: var(--color-orange-200);
+    --tw-gradient-stops: var(--tw-gradient-via-stops, var(--tw-gradient-position), var(--tw-gradient-from) var(--tw-gradient-from-position), var(--tw-gradient-to) var(--tw-gradient-to-position));
+  }
+  .from-orange-500 {
+    --tw-gradient-from: var(--color-orange-500);
+    --tw-gradient-stops: var(--tw-gradient-via-stops, var(--tw-gradient-position), var(--tw-gradient-from) var(--tw-gradient-from-position), var(--tw-gradient-to) var(--tw-gradient-to-position));
+  }
+  .from-yellow-200 {
+    --tw-gradient-from: var(--color-yellow-200);
+    --tw-gradient-stops: var(--tw-gradient-via-stops, var(--tw-gradient-position), var(--tw-gradient-from) var(--tw-gradient-from-position), var(--tw-gradient-to) var(--tw-gradient-to-position));
+  }
+  .from-yellow-300 {
+    --tw-gradient-from: var(--color-yellow-300);
+    --tw-gradient-stops: var(--tw-gradient-via-stops, var(--tw-gradient-position), var(--tw-gradient-from) var(--tw-gradient-from-position), var(--tw-gradient-to) var(--tw-gradient-to-position));
+  }
+  .from-yellow-400 {
+    --tw-gradient-from: var(--color-yellow-400);
+    --tw-gradient-stops: var(--tw-gradient-via-stops, var(--tw-gradient-position), var(--tw-gradient-from) var(--tw-gradient-from-position), var(--tw-gradient-to) var(--tw-gradient-to-position));
+  }
+  .via-amber-300 {
+    --tw-gradient-via: var(--color-amber-300);
+    --tw-gradient-via-stops: var(--tw-gradient-position), var(--tw-gradient-from) var(--tw-gradient-from-position), var(--tw-gradient-via) var(--tw-gradient-via-position), var(--tw-gradient-to) var(--tw-gradient-to-position);
+    --tw-gradient-stops: var(--tw-gradient-via-stops);
+  }
+  .to-amber-300 {
+    --tw-gradient-to: var(--color-amber-300);
+    --tw-gradient-stops: var(--tw-gradient-via-stops, var(--tw-gradient-position), var(--tw-gradient-from) var(--tw-gradient-from-position), var(--tw-gradient-to) var(--tw-gradient-to-position));
+  }
+  .to-amber-500 {
+    --tw-gradient-to: var(--color-amber-500);
+    --tw-gradient-stops: var(--tw-gradient-via-stops, var(--tw-gradient-position), var(--tw-gradient-from) var(--tw-gradient-from-position), var(--tw-gradient-to) var(--tw-gradient-to-position));
+  }
+  .to-orange-300 {
+    --tw-gradient-to: var(--color-orange-300);
+    --tw-gradient-stops: var(--tw-gradient-via-stops, var(--tw-gradient-position), var(--tw-gradient-from) var(--tw-gradient-from-position), var(--tw-gradient-to) var(--tw-gradient-to-position));
+  }
+  .to-orange-400 {
+    --tw-gradient-to: var(--color-orange-400);
+    --tw-gradient-stops: var(--tw-gradient-via-stops, var(--tw-gradient-position), var(--tw-gradient-from) var(--tw-gradient-from-position), var(--tw-gradient-to) var(--tw-gradient-to-position));
+  }
+  .to-orange-500 {
+    --tw-gradient-to: var(--color-orange-500);
+    --tw-gradient-stops: var(--tw-gradient-via-stops, var(--tw-gradient-position), var(--tw-gradient-from) var(--tw-gradient-from-position), var(--tw-gradient-to) var(--tw-gradient-to-position));
+  }
+  .to-yellow-300 {
+    --tw-gradient-to: var(--color-yellow-300);
+    --tw-gradient-stops: var(--tw-gradient-via-stops, var(--tw-gradient-position), var(--tw-gradient-from) var(--tw-gradient-from-position), var(--tw-gradient-to) var(--tw-gradient-to-position));
+  }
+  .\[background-size\:18px_18px\] {
+    background-size: 18px 18px;
+  }
+  .\[background-size\:22px_22px\] {
+    background-size: 22px 22px;
+  }
+  .bg-clip-text {
+    background-clip: text;
+  }
+  .object-cover {
+    object-fit: cover;
+  }
+  .object-center {
+    object-position: center;
+  }
+  .p-4 {
+    padding: calc(var(--spacing) * 4);
+  }
+  .p-5 {
+    padding: calc(var(--spacing) * 5);
+  }
+  .p-6 {
+    padding: calc(var(--spacing) * 6);
+  }
+  .px-2 {
+    padding-inline: calc(var(--spacing) * 2);
+  }
+  .px-2\.5 {
+    padding-inline: calc(var(--spacing) * 2.5);
+  }
+  .px-3 {
+    padding-inline: calc(var(--spacing) * 3);
+  }
+  .px-4 {
+    padding-inline: calc(var(--spacing) * 4);
+  }
+  .px-5 {
+    padding-inline: calc(var(--spacing) * 5);
+  }
+  .px-6 {
+    padding-inline: calc(var(--spacing) * 6);
+  }
+  .py-0\.5 {
+    padding-block: calc(var(--spacing) * 0.5);
+  }
+  .py-1 {
+    padding-block: var(--spacing);
+  }
+  .py-1\.5 {
+    padding-block: calc(var(--spacing) * 1.5);
+  }
+  .py-2 {
+    padding-block: calc(var(--spacing) * 2);
+  }
+  .py-2\.5 {
+    padding-block: calc(var(--spacing) * 2.5);
+  }
+  .py-3 {
+    padding-block: calc(var(--spacing) * 3);
+  }
+  .py-3\.5 {
+    padding-block: calc(var(--spacing) * 3.5);
+  }
+  .py-5 {
+    padding-block: calc(var(--spacing) * 5);
+  }
+  .py-10 {
+    padding-block: calc(var(--spacing) * 10);
+  }
+  .pt-3 {
+    padding-top: calc(var(--spacing) * 3);
+  }
+  .pt-5 {
+    padding-top: calc(var(--spacing) * 5);
+  }
+  .pt-12 {
+    padding-top: calc(var(--spacing) * 12);
+  }
+  .pr-2 {
+    padding-right: calc(var(--spacing) * 2);
+  }
+  .pb-2 {
+    padding-bottom: calc(var(--spacing) * 2);
+  }
+  .pb-10 {
+    padding-bottom: calc(var(--spacing) * 10);
+  }
+  .pb-20 {
+    padding-bottom: calc(var(--spacing) * 20);
+  }
+  .pl-4 {
+    padding-left: calc(var(--spacing) * 4);
+  }
+  .text-center {
+    text-align: center;
+  }
+  .font-display {
+    font-family: var(--font-display);
+  }
+  .font-sans {
+    font-family: var(--font-sans);
+  }
+  .text-2xl {
+    font-size: var(--text-2xl);
+    line-height: var(--tw-leading, var(--text-2xl--line-height));
+  }
+  .text-3xl {
+    font-size: var(--text-3xl);
+    line-height: var(--tw-leading, var(--text-3xl--line-height));
+  }
+  .text-4xl {
+    font-size: var(--text-4xl);
+    line-height: var(--tw-leading, var(--text-4xl--line-height));
+  }
+  .text-5xl {
+    font-size: var(--text-5xl);
+    line-height: var(--tw-leading, var(--text-5xl--line-height));
+  }
+  .text-base {
+    font-size: var(--text-base);
+    line-height: var(--tw-leading, var(--text-base--line-height));
+  }
+  .text-lg {
+    font-size: var(--text-lg);
+    line-height: var(--tw-leading, var(--text-lg--line-height));
+  }
+  .text-sm {
+    font-size: var(--text-sm);
+    line-height: var(--tw-leading, var(--text-sm--line-height));
+  }
+  .text-xl {
+    font-size: var(--text-xl);
+    line-height: var(--tw-leading, var(--text-xl--line-height));
+  }
+  .text-xs {
+    font-size: var(--text-xs);
+    line-height: var(--tw-leading, var(--text-xs--line-height));
+  }
+  .text-\[10px\] {
+    font-size: 10px;
+  }
+  .leading-\[1\.05\] {
+    --tw-leading: 1.05;
+    line-height: 1.05;
+  }
+  .leading-none {
+    --tw-leading: 1;
+    line-height: 1;
+  }
+  .leading-tight {
+    --tw-leading: var(--leading-tight);
+    line-height: var(--leading-tight);
+  }
+  .font-bold {
+    --tw-font-weight: var(--font-weight-bold);
+    font-weight: var(--font-weight-bold);
+  }
+  .font-extrabold {
+    --tw-font-weight: var(--font-weight-extrabold);
+    font-weight: var(--font-weight-extrabold);
+  }
+  .font-semibold {
+    --tw-font-weight: var(--font-weight-semibold);
+    font-weight: var(--font-weight-semibold);
+  }
+  .tracking-tight {
+    --tw-tracking: var(--tracking-tight);
+    letter-spacing: var(--tracking-tight);
+  }
+  .tracking-wide {
+    --tw-tracking: var(--tracking-wide);
+    letter-spacing: var(--tracking-wide);
+  }
+  .tracking-wider {
+    --tw-tracking: var(--tracking-wider);
+    letter-spacing: var(--tracking-wider);
+  }
+  .whitespace-nowrap {
+    white-space: nowrap;
+  }
+  .text-emerald-700 {
+    color: var(--color-emerald-700);
+  }
+  .text-orange-500 {
+    color: var(--color-orange-500);
+  }
+  .text-orange-600 {
+    color: var(--color-orange-600);
+  }
+  .text-orange-700 {
+    color: var(--color-orange-700);
+  }
+  .text-orange-800 {
+    color: var(--color-orange-800);
+  }
+  .text-stone-400 {
+    color: var(--color-stone-400);
+  }
+  .text-stone-500 {
+    color: var(--color-stone-500);
+  }
+  .text-stone-600 {
+    color: var(--color-stone-600);
+  }
+  .text-stone-700 {
+    color: var(--color-stone-700);
+  }
+  .text-stone-800 {
+    color: var(--color-stone-800);
+  }
+  .text-stone-900 {
+    color: var(--color-stone-900);
+  }
+  .text-transparent {
+    color: transparent;
+  }
+  .text-white {
+    color: var(--color-white);
+  }
+  .text-white\/90 {
+    color: color-mix(in srgb, #fff 90%, transparent);
+    @supports (color: color-mix(in lab, red, red)) {
+      color: color-mix(in oklab, var(--color-white) 90%, transparent);
+    }
+  }
+  .text-yellow-300 {
+    color: var(--color-yellow-300);
+  }
+  .text-yellow-400 {
+    color: var(--color-yellow-400);
+  }
+  .uppercase {
+    text-transform: uppercase;
+  }
+  .antialiased {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+  .opacity-0 {
+    opacity: 0%;
+  }
+  .shadow {
+    --tw-shadow: 0 1px 3px 0 var(--tw-shadow-color, rgb(0 0 0 / 0.1)), 0 1px 2px -1px var(--tw-shadow-color, rgb(0 0 0 / 0.1));
+    box-shadow: var(--tw-inset-shadow), var(--tw-inset-ring-shadow), var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow);
+  }
+  .shadow-inner {
+    --tw-shadow: inset 0 2px 4px 0 var(--tw-shadow-color, rgb(0 0 0 / 0.05));
+    box-shadow: var(--tw-inset-shadow), var(--tw-inset-ring-shadow), var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow);
+  }
+  .shadow-lg {
+    --tw-shadow: 0 10px 15px -3px var(--tw-shadow-color, rgb(0 0 0 / 0.1)), 0 4px 6px -4px var(--tw-shadow-color, rgb(0 0 0 / 0.1));
+    box-shadow: var(--tw-inset-shadow), var(--tw-inset-ring-shadow), var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow);
+  }
+  .shadow-md {
+    --tw-shadow: 0 4px 6px -1px var(--tw-shadow-color, rgb(0 0 0 / 0.1)), 0 2px 4px -2px var(--tw-shadow-color, rgb(0 0 0 / 0.1));
+    box-shadow: var(--tw-inset-shadow), var(--tw-inset-ring-shadow), var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow);
+  }
+  .shadow-sm {
+    --tw-shadow: 0 1px 3px 0 var(--tw-shadow-color, rgb(0 0 0 / 0.1)), 0 1px 2px -1px var(--tw-shadow-color, rgb(0 0 0 / 0.1));
+    box-shadow: var(--tw-inset-shadow), var(--tw-inset-ring-shadow), var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow);
+  }
+  .shadow-xl {
+    --tw-shadow: 0 20px 25px -5px var(--tw-shadow-color, rgb(0 0 0 / 0.1)), 0 8px 10px -6px var(--tw-shadow-color, rgb(0 0 0 / 0.1));
+    box-shadow: var(--tw-inset-shadow), var(--tw-inset-ring-shadow), var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow);
+  }
+  .shadow-amber-900\/5 {
+    --tw-shadow-color: color-mix(in srgb, oklch(41.4% 0.112 45.904) 5%, transparent);
+    @supports (color: color-mix(in lab, red, red)) {
+      --tw-shadow-color: color-mix(in oklab, color-mix(in oklab, var(--color-amber-900) 5%, transparent) var(--tw-shadow-alpha), transparent);
+    }
+  }
+  .shadow-orange-500\/30 {
+    --tw-shadow-color: color-mix(in srgb, oklch(70.5% 0.213 47.604) 30%, transparent);
+    @supports (color: color-mix(in lab, red, red)) {
+      --tw-shadow-color: color-mix(in oklab, color-mix(in oklab, var(--color-orange-500) 30%, transparent) var(--tw-shadow-alpha), transparent);
+    }
+  }
+  .ring-offset-2 {
+    --tw-ring-offset-width: 2px;
+    --tw-ring-offset-shadow: var(--tw-ring-inset, ) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);
+  }
+  .blur-3xl {
+    --tw-blur: blur(var(--blur-3xl));
+    filter: var(--tw-blur, ) var(--tw-brightness, ) var(--tw-contrast, ) var(--tw-grayscale, ) var(--tw-hue-rotate, ) var(--tw-invert, ) var(--tw-saturate, ) var(--tw-sepia, ) var(--tw-drop-shadow, );
+  }
+  .backdrop-blur-md {
+    --tw-backdrop-blur: blur(var(--blur-md));
+    -webkit-backdrop-filter: var(--tw-backdrop-blur, ) var(--tw-backdrop-brightness, ) var(--tw-backdrop-contrast, ) var(--tw-backdrop-grayscale, ) var(--tw-backdrop-hue-rotate, ) var(--tw-backdrop-invert, ) var(--tw-backdrop-opacity, ) var(--tw-backdrop-saturate, ) var(--tw-backdrop-sepia, );
+    backdrop-filter: var(--tw-backdrop-blur, ) var(--tw-backdrop-brightness, ) var(--tw-backdrop-contrast, ) var(--tw-backdrop-grayscale, ) var(--tw-backdrop-hue-rotate, ) var(--tw-backdrop-invert, ) var(--tw-backdrop-opacity, ) var(--tw-backdrop-saturate, ) var(--tw-backdrop-sepia, );
+  }
+  .transition {
+    transition-property: color, background-color, border-color, outline-color, text-decoration-color, fill, stroke, --tw-gradient-from, --tw-gradient-via, --tw-gradient-to, opacity, box-shadow, transform, translate, scale, rotate, filter, -webkit-backdrop-filter, backdrop-filter, display, content-visibility, overlay, pointer-events;
+    transition-timing-function: var(--tw-ease, var(--default-transition-timing-function));
+    transition-duration: var(--tw-duration, var(--default-transition-duration));
+  }
+  .duration-300 {
+    --tw-duration: 300ms;
+    transition-duration: 300ms;
+  }
+  :is(:where(.peer):checked ~ .peer-checked\:scale-110) {
+    --tw-scale-x: 110%;
+    --tw-scale-y: 110%;
+    --tw-scale-z: 110%;
+    scale: var(--tw-scale-x) var(--tw-scale-y);
+  }
+  :is(:where(.peer):checked ~ .peer-checked\:ring-4) {
+    --tw-ring-shadow: var(--tw-ring-inset, ) 0 0 0 calc(4px + var(--tw-ring-offset-width)) var(--tw-ring-color, currentcolor);
+    box-shadow: var(--tw-inset-shadow), var(--tw-inset-ring-shadow), var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow);
+  }
+  :is(:where(.peer):checked ~ .peer-checked\:ring-orange-400) {
+    --tw-ring-color: var(--color-orange-400);
+  }
+  :is(:where(.peer):focus-visible ~ .peer-focus-visible\:ring-4) {
+    --tw-ring-shadow: var(--tw-ring-inset, ) 0 0 0 calc(4px + var(--tw-ring-offset-width)) var(--tw-ring-color, currentcolor);
+    box-shadow: var(--tw-inset-shadow), var(--tw-inset-ring-shadow), var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow);
+  }
+  :is(:where(.peer):focus-visible ~ .peer-focus-visible\:ring-orange-300) {
+    --tw-ring-color: var(--color-orange-300);
+  }
+  .selection\:bg-orange-200 ::selection {
+    background-color: var(--color-orange-200);
+  }
+  .selection\:bg-orange-200::selection {
+    background-color: var(--color-orange-200);
+  }
+  .placeholder\:font-normal::placeholder {
+    --tw-font-weight: var(--font-weight-normal);
+    font-weight: var(--font-weight-normal);
+  }
+  @media (hover: hover) {
+    .hover\:-translate-y-0\.5:hover {
+      --tw-translate-y: calc(var(--spacing) * -0.5);
+      translate: var(--tw-translate-x) var(--tw-translate-y);
+    }
+    .hover\:-translate-y-1\.5:hover {
+      --tw-translate-y: calc(var(--spacing) * -1.5);
+      translate: var(--tw-translate-x) var(--tw-translate-y);
+    }
+    .hover\:scale-110:hover {
+      --tw-scale-x: 110%;
+      --tw-scale-y: 110%;
+      --tw-scale-z: 110%;
+      scale: var(--tw-scale-x) var(--tw-scale-y);
+    }
+    .hover\:rotate-\[-1deg\]:hover {
+      rotate: -1deg;
+    }
+    .hover\:rotate-\[0deg\]:hover {
+      rotate: 0deg;
+    }
+    .hover\:rotate-\[1deg\]:hover {
+      rotate: 1deg;
+    }
+    .hover\:border-orange-300:hover {
+      border-color: var(--color-orange-300);
+    }
+    .hover\:bg-orange-600:hover {
+      background-color: var(--color-orange-600);
+    }
+    .hover\:bg-stone-900:hover {
+      background-color: var(--color-stone-900);
+    }
+    .hover\:from-orange-600:hover {
+      --tw-gradient-from: var(--color-orange-600);
+      --tw-gradient-stops: var(--tw-gradient-via-stops, var(--tw-gradient-position), var(--tw-gradient-from) var(--tw-gradient-from-position), var(--tw-gradient-to) var(--tw-gradient-to-position));
+    }
+    .hover\:to-amber-600:hover {
+      --tw-gradient-to: var(--color-amber-600);
+      --tw-gradient-stops: var(--tw-gradient-via-stops, var(--tw-gradient-position), var(--tw-gradient-from) var(--tw-gradient-from-position), var(--tw-gradient-to) var(--tw-gradient-to-position));
+    }
+    .hover\:text-white:hover {
+      color: var(--color-white);
+    }
+    .hover\:underline:hover {
+      text-decoration-line: underline;
+    }
+    .hover\:shadow-lg:hover {
+      --tw-shadow: 0 10px 15px -3px var(--tw-shadow-color, rgb(0 0 0 / 0.1)), 0 4px 6px -4px var(--tw-shadow-color, rgb(0 0 0 / 0.1));
+      box-shadow: var(--tw-inset-shadow), var(--tw-inset-ring-shadow), var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow);
+    }
+    .hover\:shadow-xl:hover {
+      --tw-shadow: 0 20px 25px -5px var(--tw-shadow-color, rgb(0 0 0 / 0.1)), 0 8px 10px -6px var(--tw-shadow-color, rgb(0 0 0 / 0.1));
+      box-shadow: var(--tw-inset-shadow), var(--tw-inset-ring-shadow), var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow);
+    }
+    .hover\:shadow-orange-500\/15:hover {
+      --tw-shadow-color: color-mix(in srgb, oklch(70.5% 0.213 47.604) 15%, transparent);
+    }
+    @supports (color: color-mix(in lab, red, red)) {
+      .hover\:shadow-orange-500\/15:hover {
+        --tw-shadow-color: color-mix(in oklab, color-mix(in oklab, var(--color-orange-500) 15%, transparent) var(--tw-shadow-alpha), transparent);
+      }
+    }
+  }
+  .focus\:border-orange-400:focus {
+    border-color: var(--color-orange-400);
+  }
+  .focus\:ring-4:focus {
+    --tw-ring-shadow: var(--tw-ring-inset, ) 0 0 0 calc(4px + var(--tw-ring-offset-width)) var(--tw-ring-color, currentcolor);
+    box-shadow: var(--tw-inset-shadow), var(--tw-inset-ring-shadow), var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow);
+  }
+  .focus\:ring-orange-200:focus {
+    --tw-ring-color: var(--color-orange-200);
+  }
+  .focus\:outline-none:focus {
+    --tw-outline-style: none;
+    outline-style: none;
+  }
+  .active\:translate-y-0:active {
+    --tw-translate-y: 0px;
+    translate: var(--tw-translate-x) var(--tw-translate-y);
+  }
+  .active\:scale-95:active {
+    --tw-scale-x: 95%;
+    --tw-scale-y: 95%;
+    --tw-scale-z: 95%;
+    scale: var(--tw-scale-x) var(--tw-scale-y);
+  }
+  .disabled\:cursor-not-allowed:disabled {
+    cursor: not-allowed;
+  }
+  .disabled\:opacity-40:disabled {
+    opacity: 40%;
+  }
+  @media (hover: hover) {
+    .disabled\:hover\:translate-y-0:disabled:hover {
+      --tw-translate-y: 0px;
+      translate: var(--tw-translate-x) var(--tw-translate-y);
+    }
+    .disabled\:hover\:bg-white:disabled:hover {
+      background-color: var(--color-white);
+    }
+    .disabled\:hover\:text-stone-900:disabled:hover {
+      color: var(--color-stone-900);
+    }
+  }
+  @media (width >= 40rem) {
+    .sm\:grid-cols-2 {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+    .sm\:p-8 {
+      padding: calc(var(--spacing) * 8);
+    }
+    .sm\:px-8 {
+      padding-inline: calc(var(--spacing) * 8);
+    }
+    .sm\:pt-16 {
+      padding-top: calc(var(--spacing) * 16);
+    }
+    .sm\:text-3xl {
+      font-size: var(--text-3xl);
+      line-height: var(--tw-leading, var(--text-3xl--line-height));
+    }
+    .sm\:text-6xl {
+      font-size: var(--text-6xl);
+      line-height: var(--tw-leading, var(--text-6xl--line-height));
+    }
+    .sm\:text-lg {
+      font-size: var(--text-lg);
+      line-height: var(--tw-leading, var(--text-lg--line-height));
+    }
+  }
+  @media (width >= 48rem) {
+    .md\:grid-cols-3 {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+  }
+  @media (width >= 64rem) {
+    .lg\:col-span-2 {
+      grid-column: span 2 / span 2;
+    }
+    .lg\:col-span-3 {
+      grid-column: span 3 / span 3;
+    }
+    .lg\:grid-cols-1 {
+      grid-template-columns: repeat(1, minmax(0, 1fr));
+    }
+    .lg\:grid-cols-5 {
+      grid-template-columns: repeat(5, minmax(0, 1fr));
+    }
+  }
+}
+@keyframes wiggle {
+  0%, 100% {
+    transform: rotate(-7deg);
+  }
+  50% {
+    transform: rotate(7deg);
+  }
+}
+@keyframes bob {
+  0%, 100% {
+    transform: translateY(0) rotate(-2deg);
+  }
+  50% {
+    transform: translateY(-8px) rotate(2deg);
+  }
+}
+@keyframes pop {
+  0% {
+    transform: scale(1);
+  }
+  40% {
+    transform: scale(1.35);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+@property --tw-translate-x {
+  syntax: "*";
+  inherits: false;
+  initial-value: 0;
+}
+@property --tw-translate-y {
+  syntax: "*";
+  inherits: false;
+  initial-value: 0;
+}
+@property --tw-translate-z {
+  syntax: "*";
+  inherits: false;
+  initial-value: 0;
+}
+@property --tw-space-y-reverse {
+  syntax: "*";
+  inherits: false;
+  initial-value: 0;
+}
+@property --tw-border-style {
+  syntax: "*";
+  inherits: false;
+  initial-value: solid;
+}
+@property --tw-gradient-position {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-gradient-from {
+  syntax: "<color>";
+  inherits: false;
+  initial-value: #0000;
+}
+@property --tw-gradient-via {
+  syntax: "<color>";
+  inherits: false;
+  initial-value: #0000;
+}
+@property --tw-gradient-to {
+  syntax: "<color>";
+  inherits: false;
+  initial-value: #0000;
+}
+@property --tw-gradient-stops {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-gradient-via-stops {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-gradient-from-position {
+  syntax: "<length-percentage>";
+  inherits: false;
+  initial-value: 0%;
+}
+@property --tw-gradient-via-position {
+  syntax: "<length-percentage>";
+  inherits: false;
+  initial-value: 50%;
+}
+@property --tw-gradient-to-position {
+  syntax: "<length-percentage>";
+  inherits: false;
+  initial-value: 100%;
+}
+@property --tw-leading {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-font-weight {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-tracking {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-shadow {
+  syntax: "*";
+  inherits: false;
+  initial-value: 0 0 #0000;
+}
+@property --tw-shadow-color {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-shadow-alpha {
+  syntax: "<percentage>";
+  inherits: false;
+  initial-value: 100%;
+}
+@property --tw-inset-shadow {
+  syntax: "*";
+  inherits: false;
+  initial-value: 0 0 #0000;
+}
+@property --tw-inset-shadow-color {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-inset-shadow-alpha {
+  syntax: "<percentage>";
+  inherits: false;
+  initial-value: 100%;
+}
+@property --tw-ring-color {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-ring-shadow {
+  syntax: "*";
+  inherits: false;
+  initial-value: 0 0 #0000;
+}
+@property --tw-inset-ring-color {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-inset-ring-shadow {
+  syntax: "*";
+  inherits: false;
+  initial-value: 0 0 #0000;
+}
+@property --tw-ring-inset {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-ring-offset-width {
+  syntax: "<length>";
+  inherits: false;
+  initial-value: 0px;
+}
+@property --tw-ring-offset-color {
+  syntax: "*";
+  inherits: false;
+  initial-value: #fff;
+}
+@property --tw-ring-offset-shadow {
+  syntax: "*";
+  inherits: false;
+  initial-value: 0 0 #0000;
+}
+@property --tw-blur {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-brightness {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-contrast {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-grayscale {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-hue-rotate {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-invert {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-opacity {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-saturate {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-sepia {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-drop-shadow {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-drop-shadow-color {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-drop-shadow-alpha {
+  syntax: "<percentage>";
+  inherits: false;
+  initial-value: 100%;
+}
+@property --tw-drop-shadow-size {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-backdrop-blur {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-backdrop-brightness {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-backdrop-contrast {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-backdrop-grayscale {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-backdrop-hue-rotate {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-backdrop-invert {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-backdrop-opacity {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-backdrop-saturate {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-backdrop-sepia {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-duration {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-scale-x {
+  syntax: "*";
+  inherits: false;
+  initial-value: 1;
+}
+@property --tw-scale-y {
+  syntax: "*";
+  inherits: false;
+  initial-value: 1;
+}
+@property --tw-scale-z {
+  syntax: "*";
+  inherits: false;
+  initial-value: 1;
+}
+@layer properties {
+  @supports ((-webkit-hyphens: none) and (not (margin-trim: block))) or ((-moz-orient: inline) and (not (color:rgb(from red r g b)))) {
+    *, ::before, ::after, ::backdrop {
+      --tw-translate-x: 0;
+      --tw-translate-y: 0;
+      --tw-translate-z: 0;
+      --tw-space-y-reverse: 0;
+      --tw-border-style: solid;
+      --tw-gradient-position: initial;
+      --tw-gradient-from: #0000;
+      --tw-gradient-via: #0000;
+      --tw-gradient-to: #0000;
+      --tw-gradient-stops: initial;
+      --tw-gradient-via-stops: initial;
+      --tw-gradient-from-position: 0%;
+      --tw-gradient-via-position: 50%;
+      --tw-gradient-to-position: 100%;
+      --tw-leading: initial;
+      --tw-font-weight: initial;
+      --tw-tracking: initial;
+      --tw-shadow: 0 0 #0000;
+      --tw-shadow-color: initial;
+      --tw-shadow-alpha: 100%;
+      --tw-inset-shadow: 0 0 #0000;
+      --tw-inset-shadow-color: initial;
+      --tw-inset-shadow-alpha: 100%;
+      --tw-ring-color: initial;
+      --tw-ring-shadow: 0 0 #0000;
+      --tw-inset-ring-color: initial;
+      --tw-inset-ring-shadow: 0 0 #0000;
+      --tw-ring-inset: initial;
+      --tw-ring-offset-width: 0px;
+      --tw-ring-offset-color: #fff;
+      --tw-ring-offset-shadow: 0 0 #0000;
+      --tw-blur: initial;
+      --tw-brightness: initial;
+      --tw-contrast: initial;
+      --tw-grayscale: initial;
+      --tw-hue-rotate: initial;
+      --tw-invert: initial;
+      --tw-opacity: initial;
+      --tw-saturate: initial;
+      --tw-sepia: initial;
+      --tw-drop-shadow: initial;
+      --tw-drop-shadow-color: initial;
+      --tw-drop-shadow-alpha: 100%;
+      --tw-drop-shadow-size: initial;
+      --tw-backdrop-blur: initial;
+      --tw-backdrop-brightness: initial;
+      --tw-backdrop-contrast: initial;
+      --tw-backdrop-grayscale: initial;
+      --tw-backdrop-hue-rotate: initial;
+      --tw-backdrop-invert: initial;
+      --tw-backdrop-opacity: initial;
+      --tw-backdrop-saturate: initial;
+      --tw-backdrop-sepia: initial;
+      --tw-duration: initial;
+      --tw-scale-x: 1;
+      --tw-scale-y: 1;
+      --tw-scale-z: 1;
+    }
+  }
+}
+</style>
+  <style type="text/tailwindcss">
+    @theme {
+      --font-display: "Fredoka", ui-rounded, system-ui, sans-serif;
+      --font-sans: "Nunito", ui-sans-serif, system-ui, sans-serif;
+      --animate-wiggle: wiggle 2.4s ease-in-out infinite;
+      --animate-bob: bob 3.5s ease-in-out infinite;
+      --animate-pop: pop 0.35s ease-out;
+    }
+    @keyframes wiggle {
+      0%, 100% { transform: rotate(-7deg); }
+      50% { transform: rotate(7deg); }
+    }
+    @keyframes bob {
+      0%, 100% { transform: translateY(0) rotate(-2deg); }
+      50% { transform: translateY(-8px) rotate(2deg); }
+    }
+    @keyframes pop {
+      0% { transform: scale(1); }
+      40% { transform: scale(1.35); }
+      100% { transform: scale(1); }
+    }
+  </style>
+</head>
+<body class="min-h-screen bg-amber-50 font-sans text-stone-800 antialiased selection:bg-orange-200">
+
+  <!-- Decoratieve achtergrond -->
+  <div aria-hidden="true" class="pointer-events-none fixed inset-0 -z-10 overflow-hidden">
+    <div class="absolute -top-32 -left-24 size-96 rounded-full bg-yellow-300/40 blur-3xl"></div>
+    <div class="absolute top-1/3 -right-32 size-[28rem] rounded-full bg-orange-300/30 blur-3xl"></div>
+    <div class="absolute bottom-0 left-1/4 size-80 rounded-full bg-amber-300/30 blur-3xl"></div>
+    <div class="absolute inset-0 bg-[radial-gradient(#f59e0b22_1.5px,transparent_1.5px)] [background-size:22px_22px]"></div>
+  </div>
+
+  <!-- Header -->
+  <header class="sticky top-0 z-30 border-b border-amber-200/70 bg-amber-50/80 backdrop-blur-md">
+    <div class="mx-auto flex max-w-6xl items-center justify-between px-4 py-3">
+      <a href="https://agent-6b2502f1a2124e80f9--joyful-cuchufli-7ddcc8.netlify.app/#" class="flex items-center gap-3">
+        <span class="grid size-12 place-items-center rounded-2xl bg-gradient-to-br from-yellow-400 to-orange-500 text-2xl shadow-lg shadow-orange-500/30 animate-wiggle">🐶</span>
+        <span>
+          <span class="block font-display text-2xl font-bold leading-none tracking-tight text-stone-900">Zolder<span class="text-orange-500">Print</span></span>
+          <span class="block text-xs font-semibold text-stone-500">3D-prints met wiebeloogjes • Tilburg</span>
+        </span>
+      </a>
+      <a href="https://agent-6b2502f1a2124e80f9--joyful-cuchufli-7ddcc8.netlify.app/#winkelwagen" class="group flex items-center gap-2 rounded-full bg-stone-900 py-2 pl-4 pr-2 text-sm font-bold text-white shadow-md transition hover:-translate-y-0.5 hover:bg-orange-600">
+        <span>🛒 Mandje</span>
+        <span id="cart-count" class="grid min-w-7 place-items-center rounded-full bg-yellow-400 px-2 py-0.5 text-xs font-extrabold text-stone-900">0</span>
+      </a>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="mx-auto max-w-6xl px-4 pb-10 pt-12 text-center sm:pt-16">
+    <span class="inline-flex -rotate-2 items-center gap-2 rounded-full border-2 border-dashed border-orange-300 bg-white px-4 py-1.5 text-xs font-extrabold uppercase tracking-wider text-orange-600 shadow-sm">
+      ✨ Handgemaakt op een zolder in Tilburg
+    </span>
+    <h2 class="mx-auto mt-5 max-w-3xl font-display text-4xl font-bold leading-[1.05] text-stone-900 sm:text-6xl">
+      Schattige 3D-hondjes met
+      <span class="relative inline-block whitespace-nowrap">
+        <span class="relative z-10 bg-gradient-to-r from-orange-500 to-amber-500 bg-clip-text text-transparent">écht wiebelende ogen!</span>
+        <svg aria-hidden="true" class="absolute -bottom-2 left-0 h-3 w-full text-yellow-300" viewBox="0 0 200 12" preserveAspectRatio="none"><path d="M2 8 Q 50 0 100 6 T 198 4" stroke="currentColor" stroke-width="6" fill="none" stroke-linecap="round"></path></svg>
+      </span>
+    </h2>
+    <p class="mx-auto mt-6 max-w-2xl text-base text-stone-600 sm:text-lg">
+      Het perfecte cadeautje voor iedere hondenliefhebber, of een vrolijke blikvanger op je bureau. Kies je favoriete ras en vachtkleur!
+    </p>
+
+    <!-- Bundelprijzen -->
+    <div class="mx-auto mt-8 grid max-w-2xl grid-cols-3 gap-3 text-sm">
+      <div class="rotate-[-2deg] rounded-2xl border-2 border-amber-200 bg-white px-3 py-3 shadow-sm">
+        <div class="text-2xl">🐶</div>
+        <div class="font-semibold text-stone-500">1 hondje</div>
+        <div class="font-display text-xl font-bold text-stone-900">€ 9,50</div>
+      </div>
+      <div class="rounded-2xl border-2 border-orange-300 bg-orange-50 px-3 py-3 shadow-sm">
+        <div class="text-2xl">🐶🐶</div>
+        <div class="font-semibold text-orange-700">2 hondjes</div>
+        <div class="font-display text-xl font-bold text-stone-900">€ 17,00</div>
+      </div>
+      <div class="relative rotate-[2deg] rounded-2xl bg-gradient-to-br from-yellow-400 to-orange-500 px-3 py-3 text-white shadow-lg shadow-orange-500/30">
+        <span class="absolute -right-2 -top-3 rotate-12 rounded-full bg-stone-900 px-2 py-0.5 text-[10px] font-extrabold uppercase tracking-wide text-yellow-300">Beste deal</span>
+        <div class="text-2xl">🐶🐶🐶</div>
+        <div class="font-semibold text-white/90">Complete set</div>
+        <div class="font-display text-xl font-bold">€ 24,50</div>
+      </div>
+    </div>
+  </section>
+
+  <main class="mx-auto max-w-6xl px-4 pb-20">
+    <!-- Producten -->
+    <div id="product-grid" class="grid grid-cols-1 gap-6 md:grid-cols-3">
+        <article class="group flex flex-col rounded-[2rem] border-2 border-amber-200 bg-white p-4 shadow-md shadow-amber-900/5 transition duration-300 hover:-translate-y-1.5 hover:rotate-[-1deg] hover:border-orange-300 hover:shadow-xl hover:shadow-orange-500/15">
+          <div class="relative grid aspect-[4/3] place-items-center overflow-hidden rounded-3xl bg-gradient-to-br from-yellow-200 to-amber-300">
+            <div aria-hidden="true" class="absolute inset-0 bg-[radial-gradient(#ffffff66_2px,transparent_2px)] [background-size:18px_18px]"></div>
+            <img src="./Webpagina, compleet_files/frenchie.jpg" alt="3D-geprinte Franse Bulldog met wiebeloogjes" loading="lazy" class="absolute inset-0 size-full object-cover object-center">
+            <span class="absolute left-3 top-3 -rotate-3 rounded-full bg-white/90 px-3 py-1 text-xs font-extrabold text-orange-600 shadow-sm">Populair</span>
+            <span class="absolute bottom-3 right-3 rotate-6 rounded-full bg-stone-900 px-3 py-1 text-xs font-extrabold text-yellow-300 shadow">👀 wiebeloogjes</span>
+          </div>
+
+          <div class="flex flex-1 flex-col px-2 pb-2 pt-5">
+            <div class="flex items-start justify-between gap-3">
+              <h3 class="font-display text-2xl font-bold leading-tight text-stone-900">Franse Bulldog</h3>
+              <span class="shrink-0 rounded-xl bg-yellow-300 px-2.5 py-1 font-display text-lg font-bold text-stone-900">€ 9,50</span>
+            </div>
+            <p class="mt-1 text-sm text-stone-500">De populaire Frenchie met grote vleermuisoren</p>
+
+            <fieldset class="mt-5">
+              <legend class="text-xs font-extrabold uppercase tracking-wide text-stone-500">Kies kleur</legend>
+              <div class="mt-2 flex flex-wrap gap-2.5">
+                
+                  <label class="cursor-pointer" title="Fawn (beige/lichtbruin)">
+                    <input type="radio" name="color-frenchie" value="Fawn (beige/lichtbruin)" class="peer sr-only" checked="">
+                    <span class="block size-9 rounded-full border-2 border-stone-200 shadow-inner ring-offset-2 transition peer-checked:scale-110 peer-checked:ring-4 peer-checked:ring-orange-400 peer-focus-visible:ring-4 peer-focus-visible:ring-orange-300 hover:scale-110" style="background:#d9a66b"></span>
+                    <span class="sr-only">Fawn (beige/lichtbruin)</span>
+                  </label>
+                
+                  <label class="cursor-pointer" title="Zwart">
+                    <input type="radio" name="color-frenchie" value="Zwart" class="peer sr-only">
+                    <span class="block size-9 rounded-full border-2 border-stone-200 shadow-inner ring-offset-2 transition peer-checked:scale-110 peer-checked:ring-4 peer-checked:ring-orange-400 peer-focus-visible:ring-4 peer-focus-visible:ring-orange-300 hover:scale-110" style="background:#232020"></span>
+                    <span class="sr-only">Zwart</span>
+                  </label>
+                
+                  <label class="cursor-pointer" title="Wit">
+                    <input type="radio" name="color-frenchie" value="Wit" class="peer sr-only">
+                    <span class="block size-9 rounded-full border-2 border-stone-200 shadow-inner ring-offset-2 transition peer-checked:scale-110 peer-checked:ring-4 peer-checked:ring-orange-400 peer-focus-visible:ring-4 peer-focus-visible:ring-orange-300 hover:scale-110" style="background:#f8f4ec"></span>
+                    <span class="sr-only">Wit</span>
+                  </label>
+                
+                  <label class="cursor-pointer" title="Grijs (blauw)">
+                    <input type="radio" name="color-frenchie" value="Grijs (blauw)" class="peer sr-only">
+                    <span class="block size-9 rounded-full border-2 border-stone-200 shadow-inner ring-offset-2 transition peer-checked:scale-110 peer-checked:ring-4 peer-checked:ring-orange-400 peer-focus-visible:ring-4 peer-focus-visible:ring-orange-300 hover:scale-110" style="background:#7d8794"></span>
+                    <span class="sr-only">Grijs (blauw)</span>
+                  </label>
+                
+                  <label class="cursor-pointer" title="Bont (zwart/wit)">
+                    <input type="radio" name="color-frenchie" value="Bont (zwart/wit)" class="peer sr-only">
+                    <span class="block size-9 rounded-full border-2 border-stone-200 shadow-inner ring-offset-2 transition peer-checked:scale-110 peer-checked:ring-4 peer-checked:ring-orange-400 peer-focus-visible:ring-4 peer-focus-visible:ring-orange-300 hover:scale-110" style="background:linear-gradient(135deg, #232020 50%, #f8f4ec 50%)"></span>
+                    <span class="sr-only">Bont (zwart/wit)</span>
+                  </label>
+                
+              </div>
+              <p class="mt-2 text-sm font-semibold text-stone-700">Gekozen: <span id="chosen-frenchie" class="text-orange-600">Fawn (beige/lichtbruin)</span></p>
+            </fieldset>
+
+            <div class="mt-auto pt-5">
+              <button type="button" data-add="frenchie" class="w-full rounded-2xl bg-gradient-to-r from-orange-500 to-amber-500 py-3.5 font-extrabold text-white shadow-md shadow-orange-500/30 transition hover:from-orange-600 hover:to-amber-600 hover:shadow-lg active:scale-95">
+                + Toevoegen aan mandje
+              </button>
+            </div>
+          </div>
+        </article>
+      
+        <article class="group flex flex-col rounded-[2rem] border-2 border-amber-200 bg-white p-4 shadow-md shadow-amber-900/5 transition duration-300 hover:-translate-y-1.5 hover:rotate-[0deg] hover:border-orange-300 hover:shadow-xl hover:shadow-orange-500/15">
+          <div class="relative grid aspect-[4/3] place-items-center overflow-hidden rounded-3xl bg-gradient-to-br from-amber-200 to-orange-300">
+            <div aria-hidden="true" class="absolute inset-0 bg-[radial-gradient(#ffffff66_2px,transparent_2px)] [background-size:18px_18px]"></div>
+            <img src="./Webpagina, compleet_files/boston.jpg" alt="3D-geprinte Boston Terriër met wiebeloogjes" loading="lazy" class="absolute inset-0 size-full object-cover object-center">
+            <span class="absolute left-3 top-3 -rotate-3 rounded-full bg-white/90 px-3 py-1 text-xs font-extrabold text-orange-600 shadow-sm">Stoer</span>
+            <span class="absolute bottom-3 right-3 rotate-6 rounded-full bg-stone-900 px-3 py-1 text-xs font-extrabold text-yellow-300 shadow">👀 wiebeloogjes</span>
+          </div>
+
+          <div class="flex flex-1 flex-col px-2 pb-2 pt-5">
+            <div class="flex items-start justify-between gap-3">
+              <h3 class="font-display text-2xl font-bold leading-tight text-stone-900">Boston Terriër</h3>
+              <span class="shrink-0 rounded-xl bg-yellow-300 px-2.5 py-1 font-display text-lg font-bold text-stone-900">€ 9,50</span>
+            </div>
+            <p class="mt-1 text-sm text-stone-500">Stoere tuxedo-aftekening &amp; wiebelogen</p>
+
+            <fieldset class="mt-5">
+              <legend class="text-xs font-extrabold uppercase tracking-wide text-stone-500">Kies kleur</legend>
+              <div class="mt-2 flex flex-wrap gap-2.5">
+                
+                  <label class="cursor-pointer" title="Zwart &amp; wit (klassiek)">
+                    <input type="radio" name="color-boston" value="Zwart &amp; wit (klassiek)" class="peer sr-only" checked="">
+                    <span class="block size-9 rounded-full border-2 border-stone-200 shadow-inner ring-offset-2 transition peer-checked:scale-110 peer-checked:ring-4 peer-checked:ring-orange-400 peer-focus-visible:ring-4 peer-focus-visible:ring-orange-300 hover:scale-110" style="background:linear-gradient(135deg, #232020 50%, #f8f4ec 50%)"></span>
+                    <span class="sr-only">Zwart &amp; wit (klassiek)</span>
+                  </label>
+                
+                  <label class="cursor-pointer" title="Bruin &amp; wit">
+                    <input type="radio" name="color-boston" value="Bruin &amp; wit" class="peer sr-only">
+                    <span class="block size-9 rounded-full border-2 border-stone-200 shadow-inner ring-offset-2 transition peer-checked:scale-110 peer-checked:ring-4 peer-checked:ring-orange-400 peer-focus-visible:ring-4 peer-focus-visible:ring-orange-300 hover:scale-110" style="background:linear-gradient(135deg, #7a4a2a 50%, #f8f4ec 50%)"></span>
+                    <span class="sr-only">Bruin &amp; wit</span>
+                  </label>
+                
+                  <label class="cursor-pointer" title="Volledig zwart">
+                    <input type="radio" name="color-boston" value="Volledig zwart" class="peer sr-only">
+                    <span class="block size-9 rounded-full border-2 border-stone-200 shadow-inner ring-offset-2 transition peer-checked:scale-110 peer-checked:ring-4 peer-checked:ring-orange-400 peer-focus-visible:ring-4 peer-focus-visible:ring-orange-300 hover:scale-110" style="background:#232020"></span>
+                    <span class="sr-only">Volledig zwart</span>
+                  </label>
+                
+                  <label class="cursor-pointer" title="Grijs &amp; wit">
+                    <input type="radio" name="color-boston" value="Grijs &amp; wit" class="peer sr-only">
+                    <span class="block size-9 rounded-full border-2 border-stone-200 shadow-inner ring-offset-2 transition peer-checked:scale-110 peer-checked:ring-4 peer-checked:ring-orange-400 peer-focus-visible:ring-4 peer-focus-visible:ring-orange-300 hover:scale-110" style="background:linear-gradient(135deg, #7d8794 50%, #f8f4ec 50%)"></span>
+                    <span class="sr-only">Grijs &amp; wit</span>
+                  </label>
+                
+              </div>
+              <p class="mt-2 text-sm font-semibold text-stone-700">Gekozen: <span id="chosen-boston" class="text-orange-600">Zwart &amp; wit (klassiek)</span></p>
+            </fieldset>
+
+            <div class="mt-auto pt-5">
+              <button type="button" data-add="boston" class="w-full rounded-2xl bg-gradient-to-r from-orange-500 to-amber-500 py-3.5 font-extrabold text-white shadow-md shadow-orange-500/30 transition hover:from-orange-600 hover:to-amber-600 hover:shadow-lg active:scale-95">
+                + Toevoegen aan mandje
+              </button>
+            </div>
+          </div>
+        </article>
+      
+        <article class="group flex flex-col rounded-[2rem] border-2 border-amber-200 bg-white p-4 shadow-md shadow-amber-900/5 transition duration-300 hover:-translate-y-1.5 hover:rotate-[1deg] hover:border-orange-300 hover:shadow-xl hover:shadow-orange-500/15">
+          <div class="relative grid aspect-[4/3] place-items-center overflow-hidden rounded-3xl bg-gradient-to-br from-orange-200 to-yellow-300">
+            <div aria-hidden="true" class="absolute inset-0 bg-[radial-gradient(#ffffff66_2px,transparent_2px)] [background-size:18px_18px]"></div>
+            <img src="./Webpagina, compleet_files/mops.jpg" alt="3D-geprinte Mopshond met wiebeloogjes" loading="lazy" class="absolute inset-0 size-full object-cover object-center">
+            <span class="absolute left-3 top-3 -rotate-3 rounded-full bg-white/90 px-3 py-1 text-xs font-extrabold text-orange-600 shadow-sm">Knuffelbaar</span>
+            <span class="absolute bottom-3 right-3 rotate-6 rounded-full bg-stone-900 px-3 py-1 text-xs font-extrabold text-yellow-300 shadow">👀 wiebeloogjes</span>
+          </div>
+
+          <div class="flex flex-1 flex-col px-2 pb-2 pt-5">
+            <div class="flex items-start justify-between gap-3">
+              <h3 class="font-display text-2xl font-bold leading-tight text-stone-900">Mopshond</h3>
+              <span class="shrink-0 rounded-xl bg-yellow-300 px-2.5 py-1 font-display text-lg font-bold text-stone-900">€ 9,50</span>
+            </div>
+            <p class="mt-1 text-sm text-stone-500">Schattige platte snuit &amp; trouwe blik</p>
+
+            <fieldset class="mt-5">
+              <legend class="text-xs font-extrabold uppercase tracking-wide text-stone-500">Kies kleur</legend>
+              <div class="mt-2 flex flex-wrap gap-2.5">
+                
+                  <label class="cursor-pointer" title="Fawn (beige met zwart)">
+                    <input type="radio" name="color-pug" value="Fawn (beige met zwart)" class="peer sr-only" checked="">
+                    <span class="block size-9 rounded-full border-2 border-stone-200 shadow-inner ring-offset-2 transition peer-checked:scale-110 peer-checked:ring-4 peer-checked:ring-orange-400 peer-focus-visible:ring-4 peer-focus-visible:ring-orange-300 hover:scale-110" style="background:linear-gradient(135deg, #d9a66b 50%, #232020 50%)"></span>
+                    <span class="sr-only">Fawn (beige met zwart)</span>
+                  </label>
+                
+                  <label class="cursor-pointer" title="Zwart">
+                    <input type="radio" name="color-pug" value="Zwart" class="peer sr-only">
+                    <span class="block size-9 rounded-full border-2 border-stone-200 shadow-inner ring-offset-2 transition peer-checked:scale-110 peer-checked:ring-4 peer-checked:ring-orange-400 peer-focus-visible:ring-4 peer-focus-visible:ring-orange-300 hover:scale-110" style="background:#232020"></span>
+                    <span class="sr-only">Zwart</span>
+                  </label>
+                
+                  <label class="cursor-pointer" title="Zilver/grijs">
+                    <input type="radio" name="color-pug" value="Zilver/grijs" class="peer sr-only">
+                    <span class="block size-9 rounded-full border-2 border-stone-200 shadow-inner ring-offset-2 transition peer-checked:scale-110 peer-checked:ring-4 peer-checked:ring-orange-400 peer-focus-visible:ring-4 peer-focus-visible:ring-orange-300 hover:scale-110" style="background:#b9bdc3"></span>
+                    <span class="sr-only">Zilver/grijs</span>
+                  </label>
+                
+                  <label class="cursor-pointer" title="Wit">
+                    <input type="radio" name="color-pug" value="Wit" class="peer sr-only">
+                    <span class="block size-9 rounded-full border-2 border-stone-200 shadow-inner ring-offset-2 transition peer-checked:scale-110 peer-checked:ring-4 peer-checked:ring-orange-400 peer-focus-visible:ring-4 peer-focus-visible:ring-orange-300 hover:scale-110" style="background:#f8f4ec"></span>
+                    <span class="sr-only">Wit</span>
+                  </label>
+                
+              </div>
+              <p class="mt-2 text-sm font-semibold text-stone-700">Gekozen: <span id="chosen-pug" class="text-orange-600">Fawn (beige met zwart)</span></p>
+            </fieldset>
+
+            <div class="mt-auto pt-5">
+              <button type="button" data-add="pug" class="w-full rounded-2xl bg-gradient-to-r from-orange-500 to-amber-500 py-3.5 font-extrabold text-white shadow-md shadow-orange-500/30 transition hover:from-orange-600 hover:to-amber-600 hover:shadow-lg active:scale-95">
+                + Toevoegen aan mandje
+              </button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+    <!-- Winkelwagen -->
+    <section id="winkelwagen" class="mt-16 scroll-mt-24 overflow-hidden rounded-[2rem] border-2 border-amber-200 bg-white shadow-xl shadow-amber-900/5">
+      <div class="flex flex-wrap items-center justify-between gap-3 bg-gradient-to-r from-yellow-300 via-amber-300 to-orange-400 px-6 py-5 sm:px-8">
+        <h3 class="font-display text-2xl font-bold text-stone-900 sm:text-3xl">🛒 Jouw mandje</h3>
+        <span class="rounded-full bg-white/70 px-3 py-1 text-xs font-bold text-stone-700">Bundelkorting gaat automatisch</span>
+      </div>
+
+      <div class="grid grid-cols-1 gap-8 p-6 sm:p-8 lg:grid-cols-5">
+        <!-- Items -->
+        <div class="lg:col-span-3">
+          <div id="bundle-hint" class="mb-4 hidden rounded-2xl bg-orange-50 px-4 py-3 text-sm font-semibold text-orange-800"></div>
+          <ul id="cart-items" class="space-y-3">
+          <li class="rounded-2xl border-2 border-dashed border-amber-200 px-6 py-10 text-center">
+            <div class="text-5xl">🦴</div>
+            <p class="mt-2 font-bold text-stone-600">Je mandje is nog leeg</p>
+            <p class="text-sm text-stone-400">Kies hierboven een leuk hondje!</p>
+          </li></ul>
+        </div>
+
+        <!-- Overzicht & bestellen -->
+        <div class="space-y-5 lg:col-span-2">
+          <div class="space-y-2 rounded-2xl bg-amber-50 p-5">
+            <div class="flex justify-between text-sm text-stone-600">
+              <span>Aantal hondjes</span>
+              <span id="total-qty" class="font-bold text-stone-900">0</span>
+            </div>
+            <div class="flex justify-between text-sm text-stone-600">
+              <span>Normale prijs</span>
+              <span id="subtotal" class="font-bold text-stone-900">€ 0,00</span>
+            </div>
+            <div id="discount-row" class="hidden justify-between text-sm font-semibold text-emerald-700">
+              <span>🎉 Bundelkorting</span>
+              <span id="discount-amount" class="font-bold">− € 0,00</span>
+            </div>
+            <div class="flex items-end justify-between border-t-2 border-dashed border-amber-200 pt-3">
+              <span class="text-sm font-bold text-stone-700">Totaal <span class="block text-xs font-semibold text-stone-400">excl. eventuele verzendkosten</span></span>
+              <span id="total-price" class="whitespace-nowrap font-display text-3xl font-bold text-orange-600">€ 0,00</span>
+            </div>
+          </div>
+
+          <div class="grid gap-4 sm:grid-cols-2 lg:grid-cols-1">
+            <div>
+              <label for="delivery-method" class="mb-1 block text-xs font-extrabold uppercase tracking-wide text-stone-500">Ophalen of verzenden</label>
+              <select id="delivery-method" class="w-full rounded-xl border-2 border-amber-200 bg-white px-3 py-2.5 text-sm font-semibold focus:border-orange-400 focus:outline-none focus:ring-4 focus:ring-orange-200">
+                <option value="Ophalen in Tilburg">Ophalen in Tilburg (gratis)</option>
+                <option value="Verzenden via pakketpost">Verzenden via pakketpost (kosten koper)</option>
+              </select>
+            </div>
+            <div>
+              <label for="customer-name" class="mb-1 block text-xs font-extrabold uppercase tracking-wide text-stone-500">Jouw naam (optioneel)</label>
+              <input type="text" id="customer-name" placeholder="Bijv. Lisa" class="w-full rounded-xl border-2 border-amber-200 px-3 py-2.5 text-sm font-semibold placeholder:font-normal focus:border-orange-400 focus:outline-none focus:ring-4 focus:ring-orange-200">
+            </div>
+          </div>
+
+          <div class="flex flex-col gap-3">
+            <button id="mail-btn" type="button" class="rounded-2xl bg-gradient-to-r from-orange-500 to-amber-500 px-6 py-3.5 font-extrabold text-white shadow-lg shadow-orange-500/30 transition hover:-translate-y-0.5 hover:shadow-xl active:translate-y-0 disabled:cursor-not-allowed disabled:opacity-40 disabled:hover:translate-y-0" disabled="">
+              ✉️ Bestelling versturen per e-mail
+            </button>
+            <button id="copy-btn" type="button" class="rounded-2xl border-2 border-stone-900 bg-white px-6 py-3 font-extrabold text-stone-900 transition hover:bg-stone-900 hover:text-white disabled:cursor-not-allowed disabled:opacity-40 disabled:hover:bg-white disabled:hover:text-stone-900" disabled="">
+              📋 Kopieer bestelling (voor Marktplaats / WhatsApp)
+            </button>
+          </div>
+          <p id="copy-feedback" role="status" class="hidden rounded-xl bg-emerald-50 px-3 py-2 text-center text-sm font-bold text-emerald-700">
+            ✅ Gekopieerd! Plak hem in je Marktplaats- of WhatsApp-bericht.
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-stone-900 px-4 py-10 text-center text-sm text-stone-400">
+    <p class="font-display text-lg font-bold text-white">Zolder<span class="text-yellow-400">Print</span> • Tilburg</p>
+    <p class="mt-1">Hoogwaardige 3D-prints van duurzaam PLA • Ca. 7–8 cm hoog • Geen lijm gebruikt</p>
+    <p class="mt-3"><a href="mailto:barryhagenbeek@gmail.com" class="font-semibold text-yellow-400 hover:underline">barryhagenbeek@gmail.com</a></p>
+  </footer>
+
+  <!-- Toast -->
+  <div id="toast" role="status" aria-live="polite" class="pointer-events-none fixed bottom-6 left-1/2 z-40 -translate-x-1/2 translate-y-6 rounded-full bg-stone-900 px-5 py-3 text-sm font-bold text-white opacity-0 shadow-xl transition duration-300"></div>
+
+  <script>
+    const ORDER_EMAIL = 'barryhagenbeek@gmail.com';
+    const UNIT_PRICE = 9.50;
+
+    const BLACK = '#232020', WHITE = '#f8f4ec', FAWN = '#d9a66b', BROWN = '#7a4a2a', GREY = '#7d8794', SILVER = '#b9bdc3';
+    const split = (a, b) => `linear-gradient(135deg, ${a} 50%, ${b} 50%)`;
+
+    const products = [
+      {
+        id: 'frenchie',
+        name: 'Franse Bulldog',
+        subtitle: 'De populaire Frenchie met grote vleermuisoren',
+        emoji: '🐕', photo: 'images/frenchie.jpg',
+        tag: 'Populair',
+        bg: 'from-yellow-200 to-amber-300',
+        colors: [
+          { name: 'Fawn (beige/lichtbruin)', swatch: FAWN },
+          { name: 'Zwart', swatch: BLACK },
+          { name: 'Wit', swatch: WHITE },
+          { name: 'Grijs (blauw)', swatch: GREY },
+          { name: 'Bont (zwart/wit)', swatch: split(BLACK, WHITE) }
+        ]
+      },
+      {
+        id: 'boston',
+        name: 'Boston Terriër',
+        subtitle: 'Stoere tuxedo-aftekening & wiebelogen',
+        emoji: '🐶', photo: 'images/boston.jpg',
+        tag: 'Stoer',
+        bg: 'from-amber-200 to-orange-300',
+        colors: [
+          { name: 'Zwart & wit (klassiek)', swatch: split(BLACK, WHITE) },
+          { name: 'Bruin & wit', swatch: split(BROWN, WHITE) },
+          { name: 'Volledig zwart', swatch: BLACK },
+          { name: 'Grijs & wit', swatch: split(GREY, WHITE) }
+        ]
+      },
+      {
+        id: 'pug',
+        name: 'Mopshond',
+        subtitle: 'Schattige platte snuit & trouwe blik',
+        emoji: '🐾', photo: 'images/mops.jpg',
+        tag: 'Knuffelbaar',
+        bg: 'from-orange-200 to-yellow-300',
+        colors: [
+          { name: 'Fawn (beige met zwart)', swatch: split(FAWN, BLACK) },
+          { name: 'Zwart', swatch: BLACK },
+          { name: 'Zilver/grijs', swatch: SILVER },
+          { name: 'Wit', swatch: WHITE }
+        ]
+      }
+    ];
+
+    let cart = [];
+
+    const euro = (n) => '€ ' + n.toFixed(2).replace('.', ',');
+    const $ = (id) => document.getElementById(id);
+
+    // Bundelprijs: elke 3 hondjes € 24,50, rest 2 → € 17,00, rest 1 → € 9,50
+    function calculateTotal(qty) {
+      const sets = Math.floor(qty / 3);
+      const rest = qty % 3;
+      return sets * 24.50 + (rest === 2 ? 17.00 : rest === 1 ? 9.50 : 0);
+    }
+
+    function renderProducts() {
+      $('product-grid').innerHTML = products.map((p, i) => `
+        <article class="group flex flex-col rounded-[2rem] border-2 border-amber-200 bg-white p-4 shadow-md shadow-amber-900/5 transition duration-300 hover:-translate-y-1.5 hover:rotate-[${i === 1 ? '0' : i === 0 ? '-1' : '1'}deg] hover:border-orange-300 hover:shadow-xl hover:shadow-orange-500/15">
+          <div class="relative grid aspect-[4/3] place-items-center overflow-hidden rounded-3xl bg-gradient-to-br ${p.bg}">
+            <div aria-hidden="true" class="absolute inset-0 bg-[radial-gradient(#ffffff66_2px,transparent_2px)] [background-size:18px_18px]"></div>
+            <img src="${p.photo}" alt="3D-geprinte ${p.name} met wiebeloogjes" loading="lazy" class="absolute inset-0 size-full object-cover object-center" />
+            <span class="absolute left-3 top-3 -rotate-3 rounded-full bg-white/90 px-3 py-1 text-xs font-extrabold text-orange-600 shadow-sm">${p.tag}</span>
+            <span class="absolute bottom-3 right-3 rotate-6 rounded-full bg-stone-900 px-3 py-1 text-xs font-extrabold text-yellow-300 shadow">👀 wiebeloogjes</span>
+          </div>
+
+          <div class="flex flex-1 flex-col px-2 pb-2 pt-5">
+            <div class="flex items-start justify-between gap-3">
+              <h3 class="font-display text-2xl font-bold leading-tight text-stone-900">${p.name}</h3>
+              <span class="shrink-0 rounded-xl bg-yellow-300 px-2.5 py-1 font-display text-lg font-bold text-stone-900">€ 9,50</span>
+            </div>
+            <p class="mt-1 text-sm text-stone-500">${p.subtitle}</p>
+
+            <fieldset class="mt-5">
+              <legend class="text-xs font-extrabold uppercase tracking-wide text-stone-500">Kies kleur</legend>
+              <div class="mt-2 flex flex-wrap gap-2.5">
+                ${p.colors.map((c, ci) => `
+                  <label class="cursor-pointer" title="${c.name}">
+                    <input type="radio" name="color-${p.id}" value="${c.name}" class="peer sr-only" ${ci === 0 ? 'checked' : ''} />
+                    <span class="block size-9 rounded-full border-2 border-stone-200 shadow-inner ring-offset-2 transition peer-checked:scale-110 peer-checked:ring-4 peer-checked:ring-orange-400 peer-focus-visible:ring-4 peer-focus-visible:ring-orange-300 hover:scale-110" style="background:${c.swatch}"></span>
+                    <span class="sr-only">${c.name}</span>
+                  </label>
+                `).join('')}
+              </div>
+              <p class="mt-2 text-sm font-semibold text-stone-700">Gekozen: <span id="chosen-${p.id}" class="text-orange-600">${p.colors[0].name}</span></p>
+            </fieldset>
+
+            <div class="mt-auto pt-5">
+              <button type="button" data-add="${p.id}" class="w-full rounded-2xl bg-gradient-to-r from-orange-500 to-amber-500 py-3.5 font-extrabold text-white shadow-md shadow-orange-500/30 transition hover:from-orange-600 hover:to-amber-600 hover:shadow-lg active:scale-95">
+                + Toevoegen aan mandje
+              </button>
+            </div>
+          </div>
+        </article>
+      `).join('');
+
+      products.forEach(p => {
+        document.querySelectorAll(`input[name="color-${p.id}"]`).forEach(input => {
+          input.addEventListener('change', () => { $(`chosen-${p.id}`).textContent = input.value; });
+        });
+      });
+      document.querySelectorAll('[data-add]').forEach(btn => {
+        btn.addEventListener('click', () => addToCart(btn.dataset.add));
+      });
+    }
+
+    function addToCart(id) {
+      const product = products.find(p => p.id === id);
+      const color = document.querySelector(`input[name="color-${id}"]:checked`).value;
+      const existing = cart.find(item => item.id === id && item.color === color);
+      if (existing) existing.qty += 1;
+      else cart.push({ id, name: product.name, emoji: product.emoji, color, qty: 1 });
+      updateCart();
+      showToast(`${product.emoji} ${product.name} (${color}) toegevoegd!`);
+      const badge = $('cart-count');
+      badge.classList.remove('animate-pop');
+      void badge.offsetWidth;
+      badge.classList.add('animate-pop');
+    }
+
+    function changeQty(index, delta) {
+      cart[index].qty += delta;
+      if (cart[index].qty <= 0) cart.splice(index, 1);
+      updateCart();
+    }
+
+    function removeItem(index) {
+      cart.splice(index, 1);
+      updateCart();
+    }
+
+    function updateCart() {
+      const totalQty = cart.reduce((sum, item) => sum + item.qty, 0);
+      const subtotal = totalQty * UNIT_PRICE;
+      const total = calculateTotal(totalQty);
+      const discount = subtotal - total;
+
+      $('cart-count').textContent = totalQty;
+      $('total-qty').textContent = totalQty;
+      $('subtotal').textContent = euro(subtotal);
+      $('total-price').textContent = euro(total);
+      $('discount-amount').textContent = '− ' + euro(discount);
+      $('discount-row').classList.toggle('hidden', discount <= 0);
+      $('discount-row').classList.toggle('flex', discount > 0);
+      $('mail-btn').disabled = totalQty === 0;
+      $('copy-btn').disabled = totalQty === 0;
+
+      const hint = $('bundle-hint');
+      const rest = totalQty % 3;
+      if (totalQty === 0) {
+        hint.classList.add('hidden');
+      } else {
+        hint.classList.remove('hidden');
+        hint.textContent = rest === 0
+          ? '🎉 Top! Je hebt de complete-set-prijs: 3 hondjes voor € 24,50.'
+          : rest === 1
+            ? '💡 Voeg nog 1 hondje toe en betaal € 17,00 voor 2 (je bespaart € 2,00).'
+            : '💡 Nog 1 hondje erbij en je hebt de complete set voor € 24,50 (je bespaart € 4,00).';
+      }
+
+      const list = $('cart-items');
+      if (cart.length === 0) {
+        list.innerHTML = `
+          <li class="rounded-2xl border-2 border-dashed border-amber-200 px-6 py-10 text-center">
+            <div class="text-5xl">🦴</div>
+            <p class="mt-2 font-bold text-stone-600">Je mandje is nog leeg</p>
+            <p class="text-sm text-stone-400">Kies hierboven een leuk hondje!</p>
+          </li>`;
+        return;
+      }
+
+      list.innerHTML = cart.map((item, index) => `
+        <li class="flex items-center gap-3 rounded-2xl border-2 border-amber-100 bg-amber-50/50 p-3 sm:gap-4">
+          <span class="hidden size-12 shrink-0 place-items-center rounded-xl bg-gradient-to-br from-yellow-200 to-orange-300 text-2xl min-[400px]:grid">${item.emoji}</span>
+          <div class="min-w-0 flex-1">
+            <p class="font-extrabold leading-tight text-stone-900">${item.name}</p>
+            <p class="text-sm leading-tight text-stone-500">${item.color}</p>
+          </div>
+          <div class="flex items-center rounded-full border-2 border-amber-200 bg-white">
+            <button type="button" data-qty="${index}" data-delta="-1" aria-label="Eén minder" class="grid size-8 place-items-center rounded-full font-extrabold text-stone-600 transition hover:bg-orange-100 hover:text-orange-600">−</button>
+            <span class="w-7 text-center font-extrabold">${item.qty}</span>
+            <button type="button" data-qty="${index}" data-delta="1" aria-label="Eén meer" class="grid size-8 place-items-center rounded-full font-extrabold text-stone-600 transition hover:bg-orange-100 hover:text-orange-600">+</button>
+          </div>
+          <button type="button" data-remove="${index}" aria-label="Verwijderen" class="grid size-8 shrink-0 place-items-center rounded-full text-stone-400 transition hover:bg-red-50 hover:text-red-500">✕</button>
+        </li>
+      `).join('');
+
+      list.querySelectorAll('[data-qty]').forEach(btn => {
+        btn.addEventListener('click', () => changeQty(Number(btn.dataset.qty), Number(btn.dataset.delta)));
+      });
+      list.querySelectorAll('[data-remove]').forEach(btn => {
+        btn.addEventListener('click', () => removeItem(Number(btn.dataset.remove)));
+      });
+    }
+
+    function buildOrderText() {
+      const totalQty = cart.reduce((sum, item) => sum + item.qty, 0);
+      const total = calculateTotal(totalQty);
+      const discount = totalQty * UNIT_PRICE - total;
+      const name = $('customer-name').value.trim();
+      const lines = [
+        'Hoi! Ik wil graag de volgende 3D-hondjes bestellen:',
+        '',
+        ...cart.map(item => `- ${item.qty}x ${item.name} (${item.color})`),
+        '',
+        `Aantal hondjes: ${totalQty}`,
+        ...(discount > 0 ? [`Bundelkorting: - ${euro(discount)}`] : []),
+        `Totaal: ${euro(total)} (excl. eventuele verzendkosten)`,
+        `Bezorging: ${$('delivery-method').value}`
+      ];
+      if (name) lines.push('', `Groetjes, ${name}`);
+      return lines.join('\n');
+    }
+
+    async function copyOrder() {
+      if (cart.length === 0) return;
+      const text = buildOrderText();
+      try {
+        await navigator.clipboard.writeText(text);
+      } catch {
+        const ta = document.createElement('textarea');
+        ta.value = text;
+        ta.style.position = 'fixed';
+        ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.select();
+        document.execCommand('copy');
+        ta.remove();
+      }
+      const fb = $('copy-feedback');
+      fb.classList.remove('hidden');
+      clearTimeout(copyOrder.t);
+      copyOrder.t = setTimeout(() => fb.classList.add('hidden'), 4000);
+    }
+
+    function orderMail() {
+      if (cart.length === 0) return;
+      const subject = 'Bestelling ZolderPrint hondjes';
+      window.location.href = `mailto:${ORDER_EMAIL}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(buildOrderText())}`;
+    }
+
+    function showToast(message) {
+      const toast = $('toast');
+      toast.textContent = message;
+      toast.classList.remove('opacity-0', 'translate-y-6');
+      clearTimeout(showToast.t);
+      showToast.t = setTimeout(() => toast.classList.add('opacity-0', 'translate-y-6'), 2200);
+    }
+
+    $('copy-btn').addEventListener('click', copyOrder);
+    $('mail-btn').addEventListener('click', orderMail);
+
+    renderProducts();
+    updateCart();
+  </script>
+
+
+<script async="" src="./Webpagina, compleet_files/ar" data-netlify-deploy-id="6b250c689dc7ab82fd05e0df" data-netlify-site-id="371efd00-2db5-4a48-8b33-667bfe1f5560" data-agent-runner-id="6b2502f1a2124e80f987d82c"></script>
+<script async="" src="./Webpagina, compleet_files/hud" data-nf-variant="owner-private" data-netlify-site-id="371efd00-2db5-4a48-8b33-667bfe1f5560" data-app-host="app.netlify.com"></script>
+<iframe id="nl-hud-frame" title="Netlify" style="position: fixed; bottom: 0px; right: 0px; border: 0px; margin: 0px; padding: 0px; background: none; color-scheme: dark; z-index: 2147483645; width: 573px; height: 78px; clip-path: path(&quot;M 3 3 H 560 V 65 H 3 Z&quot;);" data-nl-ready="1" src="./Webpagina, compleet_files/saved_resource.html"></iframe></body></html>
